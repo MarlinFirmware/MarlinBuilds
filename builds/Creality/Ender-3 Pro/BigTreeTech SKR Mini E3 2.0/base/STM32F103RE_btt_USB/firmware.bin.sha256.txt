@@ -1,2 +1,2 @@
 Creality/Ender-3 Pro/BigTreeTech SKR Mini E3 2.0/base
-ba5186cf2ae352ad84e2a7c22d189857dd14930073bdec14e016d517fedf1a4d
+37429e340c0f262f78d4aaca7d7ab2caf648deef1cba1e0000545b3654b6048c

@@ -1,2 +1,2 @@
 Voxelab/Aquila/BigTreeTech SKR Mini E3 2.0
-f4ae374da67871c3c4efbe796b54ce93f8d9fd6debc223d763b0dac33dd97838
+3509ef481b4486ec78e4db3093699f7e73b18b8b19cacd79b994752f81b74fa8
