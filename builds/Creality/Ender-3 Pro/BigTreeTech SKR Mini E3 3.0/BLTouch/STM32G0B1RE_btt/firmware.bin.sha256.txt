@@ -1,2 +1,2 @@
 Creality/Ender-3 Pro/BigTreeTech SKR Mini E3 3.0/BLTouch
-381e8f703e02bf4aaa43c6a73cbce940dcf8a95a68cfd42c8194648ecd39f971
+5bb51865c95f14fce4f0a3f20a207a2b6ad632b732fb87091d102538118415a6
