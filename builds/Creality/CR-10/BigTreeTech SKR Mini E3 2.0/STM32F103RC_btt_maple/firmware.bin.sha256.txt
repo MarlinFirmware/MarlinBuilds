@@ -1,2 +1,2 @@
 Creality/CR-10/BigTreeTech SKR Mini E3 2.0
-69ebc40dbe0c5a386cfce7b00990858acddb70ccafa180b23e3627f38e9474ab
+d557795ed033211b75a2d84cefed1d079a094abfdd7cbc26878d878a5b25cf5b
