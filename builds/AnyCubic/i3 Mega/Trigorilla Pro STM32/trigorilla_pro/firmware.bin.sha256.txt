@@ -1,0 +1,2 @@
+AnyCubic/i3 Mega/Trigorilla Pro STM32
+70e5d433093a8297770cfbe6b760447ed1ce92b467a05c4daf2e29987a463c4e

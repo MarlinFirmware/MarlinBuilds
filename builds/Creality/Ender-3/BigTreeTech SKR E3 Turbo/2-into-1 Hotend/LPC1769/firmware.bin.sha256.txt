@@ -1,0 +1,2 @@
+Creality/Ender-3/BigTreeTech SKR E3 Turbo/2-into-1 Hotend
+ab13392433c58a9a877c6cef85661500567f0e39dfa9527109620144820f5c31

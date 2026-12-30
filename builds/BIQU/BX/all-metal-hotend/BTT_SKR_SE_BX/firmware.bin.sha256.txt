@@ -1,0 +1,2 @@
+BIQU/BX/all-metal-hotend
+86ae6d885ef6ee85ccd316b6e82051cbf0e5dfbbe2cc5fe90601a54c85873c7e

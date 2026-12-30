@@ -1,0 +1,2 @@
+Creality/Ender-3 V2/CrealityV427/MarlinUI
+556418e02af87fc39bb7ecf3a27fd8caed8105e67b1912ebfd3989286ff9e23d

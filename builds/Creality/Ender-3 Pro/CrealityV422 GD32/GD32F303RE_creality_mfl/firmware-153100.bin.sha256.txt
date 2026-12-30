@@ -1,0 +1,2 @@
+Creality/Ender-3 Pro/CrealityV422 GD32
+cb23e330726a8b6eec7ac7538a0ff25caaa28f57cb79df750afd142cfc7fbd48

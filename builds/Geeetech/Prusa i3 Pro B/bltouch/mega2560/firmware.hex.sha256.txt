@@ -1,0 +1,2 @@
+Geeetech/Prusa i3 Pro B/bltouch
+758203f2b652a839b49ef33d5445c3e7a445f19c676e86df4514de7e44e85c54
