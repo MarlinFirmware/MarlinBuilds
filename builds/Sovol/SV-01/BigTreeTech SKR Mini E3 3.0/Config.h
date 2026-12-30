@@ -37,7 +37,7 @@
 #define INVERT_X_DIR                             true
 #define INVERT_Y_DIR                             true
 #define INVERT_Z_DIR                             false
-#define INVERT_E0_DIR                            false
+#define INVERT_E0_DIR                            true
 
 //
 // Extruder
